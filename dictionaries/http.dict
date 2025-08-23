@@ -122,6 +122,7 @@
 "Referer"
 "Referrer-Policy"
 "Refresh"
+"Reporting-Endpoints"
 "Retry-After"
 "Save-Data"
 "Server"
