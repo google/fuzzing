@@ -105,6 +105,7 @@
 "Max-Forwards"
 "Origin"
 "P3P"
+"Permissions-Policy"
 "Pragma"
 "Proxy-Authenticate"
 "Proxy-Authorization"
