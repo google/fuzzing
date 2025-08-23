@@ -126,6 +126,7 @@
 "Retry-After"
 "Save-Data"
 "Server"
+"Server-Timing"
 "Set-Cookie"
 "Status"
 "Strict-Transport-Security"
