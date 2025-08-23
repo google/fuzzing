@@ -118,6 +118,7 @@
 "Public-Key-Pins"
 "Range"
 "Referer"
+"Referrer-Policy"
 "Refresh"
 "Retry-After"
 "Save-Data"
