@@ -70,6 +70,7 @@
 "Alt-Svc"
 "Authorization"
 "Cache-Control"
+"Clear-Site-Data"
 "Connection"
 "Connection:"
 "Content-Disposition"
