@@ -107,6 +107,7 @@
 "P3P"
 "Permissions-Policy"
 "Pragma"
+"Priority"
 "Proxy-Authenticate"
 "Proxy-Authorization"
 "Proxy-Connection"
